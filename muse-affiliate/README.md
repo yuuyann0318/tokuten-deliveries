@@ -2,21 +2,40 @@
 
 [公開LP](https://yuuyann0318.github.io/tokuten-deliveries/muse-affiliate/)
 
-ショート動画を見て「自分なら何を紹介すればいいか」と考え始めた人向けのLP。公式LINEで案件条件を質問することが主な行動。index.html を起点とする静的ページです。
+ショート動画を見た人向けに、紹介件数だけでなく1件の報酬単価を見直す考え方を伝える静的な読者特典です。HARMで悩みを選び、Museで調査・比較・下書きを準備し、InstagramとThreadsへ役割を分ける流れを扱います。
 
-## 訴求の比較
+主な行動は、公式LINEで紹介できる商品の条件・成果地点・掲載できる媒体を確認することです。ヘッダー、hero、単価の説明後、末尾に同じ指定URLのCTAを置いています。
 
-1. **媒体の使い分けと案件選び（採用）**「インスタで知ってもらう。Threadsで紹介する。」元Shortの問いを引き継ぎ、HARMで悩みを絞るところから案件の条件確認までつなげられる。
-2. **承認単価**「売れた1件に、いくら入る？」案件探し中の読者向け。本文後半で承認条件と試算を添えて使う。
-3. **投稿改善**「Museで、次の投稿の変えどころがわかる。」反応を分析したい読者向け。本文で具体例と指示文に落とす。
+## 内容
 
-## 調査と採用した要素
+1. 提供資料に記録されたAIアフィリエイトの売上実績を見る
+2. 100円、1,000円、3,000円、最大7,000円の単価差を比べる
+3. HARMの4領域から、具体的な困りごとを選ぶ
+4. 商品情報・公開URL・確認できる数字をMuseへ渡す
+5. InstagramとThreadsへ役割を分けて下書きを準備する
+6. 紹介できる商品の条件をLINEで確認する
 
-- [元Short](https://www.youtube.com/shorts/HiIqYvSQ7Mc) の0:16でHARMのH、0:32以降でリサーチとPDCA、終盤で案件選びへの接続を確認。LPでは悩み・商品・媒体・改善が同じ例の中でつながるようにした。
-- [Museの実演動画](https://www.youtube.com/watch?v=0i-Tsu-7wEI) の6:50付近の手順と3:48のLINE案内を参照。指示文の実物と、友だち追加後の具体的な質問を置いた。
-- [Threadsの案件選びの動画](https://www.youtube.com/watch?v=54wB52tYKwA) の導入で確定率の論点を確認。単価のほか、承認条件と媒体の掲載可否を確認項目にした。
-- [デジハクの参考LP](https://digital-hacks.jp/ai/) では人物と大きな見出しの配分を観察。紙面に近い本文と、赤黒の表紙に展開した。
-- [HARMの説明](https://logmi.jp/knowledge_culture/culture/81853) と [MetaのMuse公式情報](https://ai.meta.com/muse/) を参照。教材本編と、作品内の役割の説明に使用。
-- アプリアイコンの出所はMuseの配布アプリ、[Instagram](https://commons.wikimedia.org/wiki/File:Instagram_logo_2022.svg)、[Threads](https://commons.wikimedia.org/wiki/File:Threads_2026_app_icon.svg)。各マークはサービスの識別に使用。
+JavaScriptが使える環境では、HARMの切替、単価比較とMuse説明の段階表示、章進行と連動する補助CTA、指示文コピーを利用できます。非対応ブラウザ、動きを減らす設定、JavaScriptがない環境でも、数値と本文を読めます。
 
-掲載額は提供された2026年11月の集計から転記。単価は提供情報で、表は全10件が承認された場合の試算。LINE追加率やクリック率は、LPの表示と友だち追加を確認した後に実流入で評価する。
+## デザイン
+
+- 黒と無彩色を土台に、赤を主色、橙を限定的な強調色として使用
+- heroは本人写真 `matoba-closing.jpg` を基にAI編集した画像へ、正確なタイトルをHTMLで重ねる構成
+- `matoba-method.jpg` はHARMの解説者、`matoba-profile.jpg` は案件条件の案内者として本文と役割を対応
+- スクロール連動は奥行き、単価比較、Museの組み上げに限定し、通常スクロールと静止時の可読性を維持
+- OGPは実ページと同じ赤黒のタイポグラフィと主題で作成
+
+## 参照元と確認範囲
+
+変更前READMEに記録されていた参照URLを保持しています。今回の再設計では動画本文を再取得できていないため、視聴済みとは新たに主張しません。
+
+- [元Short](https://www.youtube.com/shorts/HiIqYvSQ7Mc)
+- [Museの実演動画](https://www.youtube.com/watch?v=0i-Tsu-7wEI)
+- [Threadsの案件選びの動画](https://www.youtube.com/watch?v=54wB52tYKwA)
+- [デジハクの参考LP](https://digital-hacks.jp/ai/) — 大きな約束、情報の強弱、章の明暗、行動の見せ方を構造の参考に使用。文面・画像は転用していません。
+- [HARMの説明](https://logmi.jp/knowledge_culture/culture/81853)
+- [MetaのMuse公式情報](https://ai.meta.com/muse/)
+
+アプリアイコンはMuseの配布アプリ、[Instagram](https://commons.wikimedia.org/wiki/File:Instagram_logo_2022.svg)、[Threads](https://commons.wikimedia.org/wiki/File:Threads_2026_app_icon.svg)のマークをサービス識別に使用しています。
+
+掲載額は、変更前READMEで「提供された2026年11月の集計から転記」と記録されていた値を維持しています。AIアフィリエイト月報は2026年11月、Instagram報酬管理シートは期間未確認として分けて表示しています。集計の一次原本はこのリポジトリに含まれず、今回の再設計では一次照合を実施していません。単価1,000円・3,000円・最大7,000円は提供情報です。成果地点・承認条件・掲載できる媒体は案件ごとに異なります。
