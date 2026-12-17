@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="image" href="./assets/hero-r4-wide.jpg" media="(min-width:641px)">
 <link rel="preload" as="image" href="./assets/hero-r4-mobile.jpg" media="(max-width:640px)">
-<link rel="stylesheet" href="./style-r6.css?v=20261216-r7">
+<link rel="stylesheet" href="./style-r8.css?v=20261217-r8">
 <script>document.documentElement.classList.replace('no-js','js');</script>
 <script defer src="./page-r6.js?v=20261215-r6"></script>
 </head>
@@ -34,8 +34,8 @@
       <div class="hero-copy reveal">
         <div class="service-row" aria-label="Muse、Instagram、Threads">
           <span><i class="icon-muse"><img src="./assets/icon-muse.webp" width="512" height="512" alt="Muse"></i><b>Muse</b></span>
-          <span><i><img src="./assets/icon-instagram.svg" width="24" height="24" alt="Instagram"></i><b>Instagram</b></span>
-          <span><i><img src="./assets/icon-threads.svg" width="24" height="24" alt="Threads"></i><b>Threads</b></span>
+          <span><i><img src="./assets/icon-instagram-official.png" width="240" height="240" alt="Instagram"></i><b>Instagram</b></span>
+          <span><i><img src="./assets/icon-threads-official.png" width="256" height="256" alt="Threads"></i><b>Threads</b></span>
         </div>
         <h1 id="hero-title"><span>最強AI×アフィリエイトの</span><em><span>仕組みとノウハウを</span><span>一気に解説。</span></em></h1>
       </div>
@@ -86,30 +86,40 @@
     <figure class="r7-visual r7-ai-work reveal"><img src="./assets/r7-ai-work.webp" width="1672" height="941" alt="どこをAI化するべきなのか。リサーチと動画の生成・編集を示す説明画像" loading="lazy"></figure>
     <div class="r7-steps-layout">
       <figure class="r7-visual r7-steps-visual reveal"><img src="./assets/r7-research-steps.webp" width="1122" height="1402" alt="Museで調べる、Museで整理する、別のAIで作る、投稿づくりの3ステップを示す説明画像" loading="lazy"></figure>
-      <div class="ai-roles reveal" aria-label="AIに任せる作業と人が確認する作業"><div><span>01</span><h3>Museで調べる</h3><p>商品、届ける相手、参考にする投稿を渡し、伸びた冒頭や構成を調べる。</p></div><div><span>02</span><h3>Museで整理する</h3><p>調べた内容から、投稿のフック、構成、必要な素材の案をまとめる。</p></div><div><span>03</span><h3>別のAIで作る</h3><p>整理した内容を渡し、実際の動画を生成・編集する。</p></div></div>
+      <div class="ai-roles reveal" aria-label="AIに任せる作業と人が確認する作業">
+        <div><span>01</span><h3>Museで調べる</h3><p>伸びた投稿を調べ、投稿URL、冒頭のフック、構成、使われている素材、再生数や反応数など確認できる数字と期間をスプレッドシートへ記録します。</p></div>
+        <div><span>02</span><h3>Museで整理する</h3><p>表では、再生数や反応率が高い投稿を順に並べます。反応率は、たとえば反応数÷再生数のように、指標と計算方法をそろえて比べます。その上で、上位投稿に共通するフック、構成、素材、言葉を整理します。</p></div>
+        <div><span>03</span><h3>別のAIで作る</h3><p>ランキングをもとに、Claude CodeやCodexなどで文章を書き、動画の生成・編集へつなげます。AIのままだと自分らしくない言い回しが残るので、最後は自分の言葉に直します。</p></div>
+      </div>
     </div>
-    <p class="human-check reveal">Museや動画生成・編集AIが出した内容は、商品の条件や事実とずれていないかを人が確認します。<a href="https://ai.meta.com/muse/" target="_blank" rel="noopener">Muse公式情報を見る ↗</a></p>
+    <div class="knowledge-note reveal"><h3>AIには、自分の基準を見せる。</h3><div><p>過去の投稿、自分で直した文章、書き方のルールを読ませ、次の文章へ活かす。この繰り返しで、自分に合うAIへ育てていきます。</p><p>Obsidianにためた資料をChatGPTへ参照させる。GitHubに置いた資料をClaude CodeやCodexへ読ませる。そこまで面倒なら、普段使うClaude Code、Codex、Museへ修正ルールを追記するところからで構いません。</p></div></div>
+    <p class="human-check reveal">確認できない数字は足さず、商品の条件や事実とずれていないかを最後に人が確認します。 <a href="https://ai.meta.com/muse/" target="_blank" rel="noopener">Muse公式情報を見る ↗</a></p>
+    <div class="harm-lead reveal"><h3><span>ここまで投稿の作り方を説明しました。</span><span>実際に始めるときは、まずHARMで「誰のどの悩みに届けるか」を決めます。</span></h3><p>健康、目標、人間関係、お金は、人が悩み続けるテーマです。競争が少ないだけで需要のない場所へ行くのではなく、まず需要がある市場を選びます。</p></div>
     <figure class="r7-visual r7-harm-visual reveal"><picture><source media="(max-width:640px)" srcset="./assets/r7-harm-mobile.webp" width="1122" height="1402"><img src="./assets/r7-harm.webp" width="1536" height="1024" alt="HARMの法則。健康、目標、人間関係、お金の4分類から紹介テーマを選ぶ説明画像" loading="lazy"></picture></figure>
-    <div class="harm reveal"><div class="harm-copy"><p>HARMの法則</p><h3>読者の悩みから、<br>紹介テーマを選ぶ。</h3><span>HARMは、読者の悩みから紹介テーマを選ぶための4分類です。相手の悩みと、紹介する商品を合わせるときに使います。</span></div><div class="harm-grid" aria-label="HARMの4分類"><p><b>H</b><span>Health<small>健康</small></span></p><p><b>A</b><span>Ambition<small>目標</small></span></p><p><b>R</b><span>Relation<small>人間関係</small></span></p><p><b>M</b><span>Money<small>お金</small></span></p></div></div>
+    <div class="strategy-layout reveal">
+      <figure><img src="./assets/r8-lanchester-strategy.jpg" width="1672" height="941" alt="需要のある大きな市場の中で狙う相手と悩みを一点へ絞る、ランチェスター戦略の説明画像" loading="lazy"></figure>
+      <div><h3><span>需要がある市場で、</span><span>狭い悩みへ一点集中。</span></h3><p>HARMで大きな市場を選んだら、まだ十分に応えられていない狭い悩みへ絞ります。レッドオーシャンの中に、自分が狙うブルーオーシャンを見つけるイメージです。</p><p>弱い側ほど市場や相手を細かく分け、勝てる分野へ一点集中する。ランチェスター戦略の考え方にもつながります。</p></div>
+    </div>
     <div class="cta-block reveal"><p>もっと学びたい方へ</p><a class="line-button" data-line-cta href="https://utage-system.com/line/open/FjZjCpIKWd5L?mtid=CuVs2J1pDb8j"><span>ゆうやの公式LINEはこちら</span><i aria-hidden="true">↗</i></a></div>
-    <p class="chapter-bridge reveal">AIを使えば、リサーチや動画づくりの作業は減らせます。けれど、1件の報酬が低いままなら、売れても報酬は増えにくい。最後に、案件ごとの単価の違いを見ていきます。<a href="#chapter-3">第3章へ ↓</a></p>
+    <p class="chapter-bridge reveal">HARMで届ける悩みを決めてから、Museで投稿を調べ、InstagramやThreadsなどの投稿づくりへつなげる。AIで作業を減らし、投稿の数が増えれば、成果が生まれる機会も増やせます。ただ、1件の報酬が低いままだと、収入は増えにくい。ここに1つだけ落とし穴があります。<a href="#chapter-3">第3章へ ↓</a></p>
   </div></section>
 
   <section class="chapter chapter-three" id="chapter-3" aria-labelledby="chapter-3-title"><div class="shell">
     <header class="chapter-head reveal"><p>第3章</p><h2 id="chapter-3-title"><span>AI×アフィリエイトの</span><span>落とし穴</span></h2></header>
-    <div class="answer reveal"><h3>AIで投稿を作れば、<br>報酬も増えるのか？</h3><p><strong>落とし穴は、1件の報酬が安いことです。</strong> AIで投稿づくりを進めても、1件の報酬が低ければ、売れても報酬は増えにくい。案件を選ぶときは、商品価格だけでなく、1件の報酬、成果条件、掲載できる場所まで確認します。</p></div>
-    <div class="reward-layout"><figure class="chapter-photo reveal"><img src="./assets/reward-example-r4.jpg" width="1440" height="1080" alt="赤い光で照らされた琥珀色の化粧品ボトル" loading="lazy"></figure><div class="reward-case reveal"><p>僕が扱っている案件の一例</p><h3>1,000〜2,000円の<br>化粧品でも</h3><dl><div><dt>1件の報酬</dt><dd>3,000円</dd></div><div><dt>条件により</dt><dd>最大7,000円</dd></div></dl><small>報酬は案件と成果条件によって異なり、すべての商品に当てはまるものではありません。</small></div></div>
-    <div class="rate-example reveal"><div><p>料率で決まる場合</p><h3>美容・コスメ・香水 <strong>4%</strong></h3><span>税・送料を除く金額が1,000円なら40円、2,000円なら80円が計算例です。料率アップなどで条件が変わる場合があります。</span></div><figure><a href="./assets/rate-beauty-4pct.png" data-zoom-open data-zoom-caption="楽天アフィリエイト公式ガイドライン・美容・コスメ・香水の通常料率4%"><img src="./assets/rate-beauty-4pct.png" width="640" height="82" alt="楽天アフィリエイトの美容・コスメ・香水の料率4%を示す公式画面の一部" loading="lazy"></a><figcaption><span>画像をタップして拡大</span><a href="https://affiliate.rakuten.co.jp/guideline/rule/?l-id=newguide_paydetail" target="_blank" rel="noopener">楽天アフィリエイト公式ガイドライン</a>（2026年12月確認）</figcaption></figure></div>
+    <div class="answer reveal"><h3>AIで投稿を増やせば、<br>そのまま収入も増えるのか？</h3><p>AIでリサーチや制作を進めれば、投稿の数や、成果が生まれる機会は増やせます。<strong>ただ、落とし穴は1件の報酬が安いことです。</strong> 1件の報酬が低いままなら、売れても収入はなかなか増えません。</p></div>
+    <div class="rate-example reveal"><div><p>楽天アフィリエイトの美容・コスメ・香水の例</p><h3>1,000円 × 4% ＝ <strong>40円</strong></h3><span>楽天の料率は、税・送料を除く商品金額にかかります。40円 × 100個で、100個売ってやっと4,000円。これって稼げそうですか？ これは楽天の同ジャンルの通常料率を使った計算例で、料率アップなどにより条件が変わる場合があります。</span></div><figure><a href="./assets/rate-beauty-4pct.png" data-zoom-open data-zoom-caption="楽天アフィリエイト公式ガイドライン・美容・コスメ・香水の通常料率4%"><img src="./assets/rate-beauty-4pct.png" width="640" height="82" alt="楽天アフィリエイトの美容・コスメ・香水の料率4%を示す公式画面の一部" loading="lazy"></a><figcaption><span>画像をタップして拡大</span><a href="https://affiliate.rakuten.co.jp/guideline/rule/?l-id=newguide_paydetail" target="_blank" rel="noopener">楽天アフィリエイト公式ガイドライン</a>（2026年12月確認）</figcaption></figure></div>
     <figure class="r7-visual r7-asp-visual reveal"><img src="./assets/r7-asp.webp" width="1536" height="1024" alt="商品を売りたい会社と紹介する人をASPがつなぎ、案件ごとに報酬と成果条件が変わることを示す説明画像" loading="lazy"></figure>
-    <div class="asp-note reveal"><h3>ASPや案件が違えば、<br>報酬と成果条件も変わる。</h3><p>ASPは、商品を売りたい会社と、紹介する人をつなぐサービスです。</p></div>
+    <div class="asp-note reveal"><div><p>いや、ASPって何？</p><h3>商品を売りたい会社と、<br>紹介する人をつなぐ。</h3></div><div><p>家を売りたい人と買いたい人の間に不動産会社が入るように、ASPは広告主とアフィリエイターを仲介します。A8.netはASPの1つです。</p><p class="service-roles">楽天ROOMは楽天アフィリエイトを利用したショッピングSNS、ハピタスはポイントモールです。</p><p>ASPや案件の選び方で、1件の報酬と成果条件は変わります。だからこそ、報酬だけでなく条件まで見て、慎重に選んでほしいです。</p><p class="asp-links"><a href="https://www.a8.net/campus/affiliate-dictionary/asp.html" target="_blank" rel="noopener">A8.net公式のASP解説 ↗</a></p></div></div>
+    <div class="reward-layout"><figure class="chapter-photo reveal"><img src="./assets/reward-example-r4.jpg" width="1440" height="1080" alt="赤い光で照らされた琥珀色の化粧品ボトル" loading="lazy"></figure><div class="reward-case reveal"><p>僕が扱っている案件の一例</p><h3>1,000〜2,000円の<br>化粧品でも</h3><dl><div><dt>案件例</dt><dd>3,000円</dd></div><div><dt>案件例</dt><dd>5,000円</dd></div><div><dt>条件により</dt><dd>最大7,000円</dd></div></dl><small>報酬は案件と成果条件によって異なり、すべての商品に当てはまるものではありません。</small></div></div>
+    <p class="closing-bridge reveal">ここまで、AIで投稿を作る流れと、案件・報酬の選び方を説明してきました。最後に、僕がこの手法を伝えたい理由をお話しします。</p>
     <figure class="r7-visual r7-closing-visual reveal"><img src="./assets/r7-closing.webp" width="1672" height="941" alt="庭園の風景と本人を配し、自分の理想を叶えてほしいという言葉を添えた画像" loading="lazy"></figure>
     <div class="closing-copy reveal">
       <h3>自分の理想を、<br class="mobile-only">叶えてほしい。</h3>
-      <p>僕もこれで、今はかなり余裕ができました。家族と旅行へ行ったり、場所や時間に縛られない生活ができるようになりました。</p>
+      <p>僕もこれで、今はかなり余裕ができました。家族と旅行へ行ったり、<strong>場所や時間に縛られない生活</strong>ができるようになりました。</p>
       <p>今、AIを使った手法はたくさんあります。でも僕は、ここまで本気でマネタイズ、お金を稼ぐことに特化した手法とノウハウは、ほかにないと思っています。</p>
-      <p>ここでしっかり結果を出して、自分の理想を叶えてほしい。</p>
+      <p><strong>ここでしっかり結果を出して、自分の理想を叶えてほしい。</strong></p>
       <p>親やきょうだい、子供、動物、他人のために頑張る人。自分の夢や目標を叶えたい人。今のつらい現状を脱して、自分の本来の姿を取り戻したい人。</p>
-      <p>いろんな人がいると思うんですけど、みんなが向かっている夢は一緒です。ぜひ、一緒に頑張りましょうね。</p>
+      <p>いろんな人がいると思うんですけど、みんなが向かっている夢は一緒です。<strong>ぜひ、一緒に頑張りましょうね。</strong></p>
       <p class="closing-line">この手法の詳しい進め方は、LINEでお伝えします。</p>
     </div>
     <div class="cta-block reveal"><p>もっと学びたい方へ</p><a class="line-button" data-line-cta href="https://utage-system.com/line/open/FjZjCpIKWd5L?mtid=CuVs2J1pDb8j"><span>ゆうやの公式LINEはこちら</span><i aria-hidden="true">↗</i></a></div>
